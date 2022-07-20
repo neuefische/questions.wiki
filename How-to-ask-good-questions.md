@@ -10,6 +10,7 @@ To be able to give the best support we recommend following these steps when you 
 - Use code-blocks, it helps when reading the question
 - Be patient, sometimes an answer requires some research.
 - The easier it is to understand the question, the faster we can give a reasonable answer.
+- If you cannot ask the question in english, feel free to use german.
 
 > :bulb: Hint  
 > There are no stupid questions.  
@@ -154,3 +155,40 @@ Hey! I implemented a drag and drop feature for the bank accounts on the dashboar
 
 - Depolyment: https://capstone-project-git-feature-drag-and-drop-dananhsl.vercel.app/
 - Sourcecode: https://github.com/dananhsl/capstone-project/pull/45
+
+## Example 5 (via [Mareikel Boßelmann](https://github.com/mbosselmann))
+
+Link to actual question: https://github.com/neuefische/questions/discussions/11
+
+### Title
+
+**Problem mit Card Komponente und Styled Components**
+
+### Body
+
+Hallo,
+gerade arbeite ich an meiner Card Komponente und bekomme eine Fehlermeldung, die ich nicht verstehe. Sie bezieht sich anscheinend auf meine Styled Component und wird von ESLint erzeugt. 
+
+Ich habe meinen aktuellen Stand committed und gepusht. [Dieser ist unter diesem Link erreichbar.](https://github.com/mbosselmann/capstone-template-test/commit/d28b15bfea07ab0ce4839739aadaa35843ee89ec) Der Branch heißt `card`.
+
+**Beschreibung des Fehlers:**
+**Wie kann man den Fehler reproduzieren?**
+Direkt beim Starten des Development Servers wird diese Fehlermeldung im Browser angezeigt.
+**Wo und wann tritt er auf?**
+Direkt beim Starten des Development Servers.
+**Was wird erwartet, was passiert?**
+Ich erwarte, dass meine Komponente ohne Fehlermeldung rendert. Klicke ich die Fehlermeldung weg, wird diese trotzdem angezeigt, aber wenn ich den Development Server neustarte oder den Browser refreshe taucht die Fehlermeldung erneut auf.
+**Was sind die Fehlermeldungen?**
+```
+ERROR
+
+[eslint] 
+src/components/Card/Card.js
+  Line 18:17:  'styled' is not defined  no-undef
+
+Search for the keywords to learn more about each error.
+```
+**Was habe ich bereits ausprobiert:**
+Ich habe bereits nach diesem Fehler online gesucht und ich habe probiert die Styled Component neu zu schreiben, weil ich dachte, dass ich einen Fehler in der Syntax habe. Dennoch taucht dieser Fehler immer wieder auf.
+
+Vielen Dank für eure Hilfe!
