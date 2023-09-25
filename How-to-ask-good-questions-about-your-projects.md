@@ -156,7 +156,7 @@ Hey! I implemented a drag and drop feature for the bank accounts on the dashboar
 - Depolyment: https://capstone-project-git-feature-drag-and-drop-dananhsl.vercel.app/
 - Sourcecode: https://github.com/dananhsl/capstone-project/pull/45
 
-## Example 5 (via [Mareikel Boßelmann](https://github.com/mbosselmann))
+## Example 5 (via [Mareike Boßelmann](https://github.com/mbosselmann))
 
 Link to actual question: https://github.com/neuefische/questions/discussions/11
 
