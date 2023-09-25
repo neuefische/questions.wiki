@@ -107,7 +107,7 @@ I tried to use the `nth-child` selector for a list of elements, but it doesn't w
 
 ### Questions about coding problems in your own project (personal website, quiz app, other recap projects, etc.)
 
-Check our guide with tips on [how to ask questions about your own projects](https://github.com/neuefische/questions/wiki/How-to-ask-good-questions).
+Check our guide with tips on [how to ask questions about your own projects](https://github.com/neuefische/questions/wiki/Web:-Capstone-Projects-%E2%80%90-How-to-ask-good-questions).
 
 ## Code formatting
 
