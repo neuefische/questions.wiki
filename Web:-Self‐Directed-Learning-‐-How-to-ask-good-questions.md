@@ -10,14 +10,14 @@ Our discussion board is part of the neuefische organization on GitHub. You can f
 
 1. Click on the `New Discussion` button
 
-   ![New Discussion Button](https://github.com/neuefische/questions/blob/update/assets/new-discussion.png?raw=true)
+   ![New Discussion Button](https://github.com/neuefische/questions/blob/main/assets/new-discussion.png?raw=true)
 
 2. Select the correct category for your question: **Web: Self-directed learning** and click on the `Get started` button
-   ![Select Category](https://github.com/neuefische/questions/blob/update/assets/select-category.png?raw=true)
+   ![Select Category](https://github.com/neuefische/questions/blob/main/assets/select-category.png?raw=true)
 
 3. Give your topic a title and write your question in the text field. You can use markdown to format your text. See [the next section](#how-to-ask-questions) for examples of how you can write your questions.
 
-   ![Create Topic](https://github.com/neuefische/questions/blob/update/assets/post-discussion.png?raw=true)
+   ![Create Topic](https://github.com/neuefische/questions/blob/main/assets/post-discussion.png?raw=true)
 
 4. When you are done click on the `Start discussion` button. Your post will now be visible to others and they can start answering your question.
 
